@@ -11,8 +11,7 @@ var/
 # IDE's
 .vscode/
 .idea/
-
-
+HydraOS_V_0_0_2/.vs/
 ##### Files #####
 ignore.*
 *.ignore.*
@@ -22,4 +21,20 @@ ignore.*
 .env.test
 *.pem
 
+##### Hydra-Nexus Runtime & Personal Data #####
+*.db
+*.sqlite
+*.sqlite3
+**/Data/defaults.cfg
+**/Data/host.json
+**/Data/application.json
+
+##### Python & Visual Studio #####
+__pycache__/
+*.py[cod]
+*$py.class
+.vs/
+bin/
+obj/
+*.user
 ###< carloshmarques/hydra-nexus ###
