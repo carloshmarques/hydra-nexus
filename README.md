@@ -5,7 +5,7 @@
 <div align="center">
   <!-- Change your logo -->
   <a href="https://github.com/carloshmarques/hydra-nexus">
-    <img width="100%" src="https://i.imgur.com/SVvgxJF.png" alt="@carloshmarques/hydra-nexus's logo">
+    <img width="100%" src="assets/images/logo.svg" alt="@carloshmarques/hydra-nexus's logo">
   </a>
   <br>
   <a href="https://github.com/carloshmarques/hydra-nexus/issues">
