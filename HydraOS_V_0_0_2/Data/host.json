@@ -1,0 +1,22 @@
+{
+  "hostname": "Home",
+  "username": "carlo",
+  "os_info": "Windows 11",
+  "architecture": "AMD64",
+  "culture": "('Portuguese_Portugal', '1252')",
+  "state": {
+    "first_use": false,
+    "is_git_repo": false,
+    "git_branch": "",
+    "git_remote": ""
+  },
+  "paths": {
+    "appdata_dir": "C:/Users/carlo/AppData/Roaming/HydraOS/Docs",
+    "local_fallback_dir": "C:/HydraOS/Docs",
+    "active_docs_dir": "C:/Users/carlo/AppData/Roaming/HydraOS/Docs",
+    "templates_dir": "C:/Users/carlo/OneDrive/Desktop/HydraOS_V_0_0_2/HydraOS_V_0_0_2/Data/Core/Templates",
+    "database": "C:/Users/carlo/OneDrive/Desktop/HydraOS_V_0_0_2/HydraOS_V_0_0_2/Data/MyData.db"
+  },
+  "storage": [],
+  "discovered_at": "2026-11-30T19:43:30"
+}

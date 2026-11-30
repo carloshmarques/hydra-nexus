@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\carlo\\OneDrive\\Desktop\\HydraOS_V_0_0_2\\HydraOS_V_0_0_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{380A7511-A354-6D7A-0CC0-8FA1F1BA7B6C}|Itens de Solu\u00E7\u00E3o{380A7511-A354-6D7A-0CC0-8FA1F1BA7B6C}|C:\\Users\\carlo\\OneDrive\\Desktop\\HydraOS_V_0_0_2\\HydraOS_V_0_0_2\\Data\\Core\\Drivers\\system_discovery_driver.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{380A7511-A354-6D7A-0CC0-8FA1F1BA7B6C}|Itens de Solu\u00E7\u00E3o{380A7511-A354-6D7A-0CC0-8FA1F1BA7B6C}|solutionrelative:Data\\Core\\Drivers\\system_discovery_driver.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7351019F-9134-4089-93A3-A3DBE688C6AF}|SessionManager\\SessionManager.pyproj|C:\\Users\\carlo\\OneDrive\\Desktop\\HydraOS_V_0_0_2\\HydraOS_V_0_0_2\\SessionManager\\SessionManager.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7351019F-9134-4089-93A3-A3DBE688C6AF}|SessionManager\\SessionManager.pyproj|solutionrelative:SessionManager\\SessionManager.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "system_discovery_driver.py",
+              "DocumentMoniker": "C:\\Users\\carlo\\OneDrive\\Desktop\\HydraOS_V_0_0_2\\HydraOS_V_0_0_2\\Data\\Core\\Drivers\\system_discovery_driver.py",
+              "RelativeDocumentMoniker": "Data\\Core\\Drivers\\system_discovery_driver.py",
+              "ToolTip": "C:\\Users\\carlo\\OneDrive\\Desktop\\HydraOS_V_0_0_2\\HydraOS_V_0_0_2\\Data\\Core\\Drivers\\system_discovery_driver.py",
+              "RelativeToolTip": "Data\\Core\\Drivers\\system_discovery_driver.py",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAmwAwBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-11-30T19:17:03.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SessionManager.py",
+              "DocumentMoniker": "C:\\Users\\carlo\\OneDrive\\Desktop\\HydraOS_V_0_0_2\\HydraOS_V_0_0_2\\SessionManager\\SessionManager.py",
+              "RelativeDocumentMoniker": "SessionManager\\SessionManager.py",
+              "ToolTip": "C:\\Users\\carlo\\OneDrive\\Desktop\\HydraOS_V_0_0_2\\HydraOS_V_0_0_2\\SessionManager\\SessionManager.py",
+              "RelativeToolTip": "SessionManager\\SessionManager.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-11-30T18:07:36.867Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
