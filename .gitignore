@@ -11,7 +11,7 @@ var/
 # IDE's
 .vscode/
 .idea/
-HydraOS_V_0_0_2/.vs/
+.vs/
 ##### Files #####
 ignore.*
 *.ignore.*
