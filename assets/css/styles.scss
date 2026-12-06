@@ -1,0 +1,52 @@
+---
+---
+
+@import "config/variables";
+@import "components/nav";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: $primary-color;
+  color: $text-color;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+}
+
+.hero-section {
+  position: fixed;
+  top: 0;
+  left: $nav-width;
+  width: calc(100% - #{$nav-width});
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; // Alinha no topo
+  align-items: flex-start;     // Encosta à esquerda (junto à nav)
+  text-align: left;            // Alinha o texto à esquerda
+  padding: 0.5vh 0 0 3rem;      // 12vh do topo e 3rem de respiro da nav (podes mudar 3rem para 1.5rem se quiseres ainda mais encostado)
+  background-color: $primary-color;
+  z-index: 1;
+
+  h1 {
+    font-size: 3rem;
+    color: $secondary-color;
+    margin-bottom: 1rem;
+  }
+}
+
+
+
+.sliding-body {
+  position: relative;
+  margin-top: 100vh;
+  background-color: darken($primary-color, 3%);
+  min-height: 100vh;
+  padding: 4rem 3rem;
+  z-index: 2;
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.5);
+}

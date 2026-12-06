@@ -1,0 +1,99 @@
+@use "sass:color";
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0; }
+
+.vertical-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background-color: #1d1d1d;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1rem;
+  z-index: 100; }
+  .vertical-nav .nav-logo {
+    width: 100%;
+    margin-bottom: 2.5rem; }
+    .vertical-nav .nav-logo a {
+      display: block; }
+    .vertical-nav .nav-logo img {
+      width: 100%;
+      height: auto;
+      display: block; }
+  .vertical-nav .nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem; }
+    .vertical-nav .nav-links li {
+      width: 100%; }
+      .vertical-nav .nav-links li a {
+        display: block;
+        width: 100%;
+        padding: 0.85rem 1.2rem;
+        background-color: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-left: 3px solid transparent;
+        border-radius: 4px;
+        color: #fff;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        transition: all 0.25s ease; }
+        .vertical-nav .nav-links li a:hover {
+          background-color: rgba(255, 101, 39, 0.12);
+          border-color: rgba(255, 101, 39, 0.4);
+          border-left: 3px solid #ff6527;
+          color: #ff6527;
+          transform: translateX(4px); }
+
+.main-wrapper {
+  margin-left: 240px;
+  width: calc(100% - 240px); }
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0; }
+
+body {
+  background: #272727;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5; }
+
+.hero-section {
+  position: fixed;
+  top: 0;
+  left: 240px;
+  width: calc(100% - 240px);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+  padding: 0.5vh 0 0 3rem;
+  background-color: #272727;
+  z-index: 1; }
+  .hero-section h1 {
+    font-size: 3rem;
+    color: #ff6527;
+    margin-bottom: 1rem; }
+
+.sliding-body {
+  position: relative;
+  margin-top: 100vh;
+  background-color: #1f1f1f;
+  min-height: 100vh;
+  padding: 4rem 3rem;
+  z-index: 2;
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.5); }
