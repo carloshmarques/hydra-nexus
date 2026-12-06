@@ -1,0 +1,33 @@
+###> carloshmarques/hydra-nexus ###
+
+##### Folders #####
+build/
+dist/
+node_modules/
+vendor/
+var/
+.tmp/
+
+# IDE's
+.vscode/
+.idea/
+.vs/
+##### Files #####
+ignore.*
+*.ignore.*
+
+# Environment variables and secret keys
+.env
+.env.test
+*.pem
+##### Jekyll & Pug Build Outputs #####
+_site
+.pug-cache
+.sass-cache
+.jekyll-cache
+.jekyll-metadata
+Gemfile.lock
+#######3Personal Folders###########
+documents
+
+###< carloshmarques/hydra-nexus ###
